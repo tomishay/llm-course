@@ -1,0 +1,8 @@
+{"prompt": "What is 2+2?", "response": "4"}
+{"prompt": "Name a prime number greater than 10.", "response": "11 is a prime number greater than 10."}
+{"prompt": "Translate 'chat' from French.", "response": "Cat."}
+{"prompt": "Summarize: The cat sat on the mat.", "response": ""}
+{"prompt": "Explain RL in one sentence.", "response": "An agent learns to act by trial and error to maximize reward."}
+{"prompt": "What is 2+2?", "response": "4"}
+{"prompt": "  ", "response": "Hello"}
+{"prompt": "Give a synonym for fast.", "response": "Quick."}
